@@ -9,22 +9,31 @@ This repository implements the research pipeline for the **BREAKTHROUGH 25: Grap
 
 ## 📊 Pipeline Architecture
 
-The flowchart below visualizes the methodology and execution sequence implemented in this project:
+The flowchart below visualizes the methodology, code modules, and logical execution sequence of the project:
 
 ```mermaid
 graph TD
-    subgraph Data Engineering
-        A["Raw Input Datasets"] --> B["Data Preprocessing & Normalisation"]
-        B --> C["Feature Engineering & Selection"]
+    subgraph "Phase 1: Environment & System Setup"
+        N0["Ingest & Parse: Graph Neural Network for Student Social Support Mapping"]
+        N1["The Scientific Gap"]
     end
-    subgraph Model Architecture
-        C --> D["Multi-Model Comparative Training"]
-        D --> E["Validation via Stratified CV"]
-        E --> F["Hyperparameter Tuning & Threshold Optimization"]
+    subgraph "Phase 2: Signal & Core Processing"
+        N2["Data Collection Design"]
+        N3["Anonymous Social Survey"]
+        N4["Sigmoid"]
     end
-    subgraph Inference & Metrics
-        F --> G["Final Classification / Regression Performance Reports"]
+    subgraph "Phase 3: Validation & Performance Evaluation"
+        N5["Relu"]
+        N6["Generate Student Network"]
+        N7["Normalize Adjacency"]
     end
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    N6 --> N7
 ```
 
 ---
