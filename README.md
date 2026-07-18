@@ -1,7 +1,7 @@
 # BREAKTHROUGH 25: Graph Neural Network for Student Social Support Mapping
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-
+![Neural](https://img.shields.io/badge/Domain-Neural-blue)
 
 This repository implements the research pipeline for the **BREAKTHROUGH 25: Graph Neural Network for Student Social Support Mapping** project, developed by the Runtime-Slayers research group.
 
@@ -40,7 +40,7 @@ graph TD
 
 ## 🔍 Abstract & Research Context
 
-
+--- # PART A: WHAT IS THIS AND WHY DOES IT MATTER? ## 1. The Idea in Plain English Students who become isolated, bullied, or socially disconnected are the ones who drop out, fail, or have mental health crises. But teachers and counselors can't see invisible social networks. **Graph Neural Networks (GNNs)** can model relationships between entities as nodes and edges. **Your breakthrough**: Use a GNN to map the social support network of an entire student cohort — who talks to whom, who studies with whom, who eats lunch alone — and then predict which students are most vulnerable to isolation-induced academic failure or mental health crisis. The GNN doesn't just identify isolated students (that's trivial) — it identifies students whose *position in the network* makes them vulnerable to *cascade failures* (e.g., if their one friend drops out, they lose all social support). **Nobody has applied GNN-based cascade failure analysis to student social networks with the goal of preemptive intervention.**
 
 ---
 
