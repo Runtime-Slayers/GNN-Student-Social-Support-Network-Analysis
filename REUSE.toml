@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "GNN-Student-Social-Support-Network-Analysis"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/GNN-Student-Social-Support-Network-Analysis)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/GNN-Student-Social-Support-Network-Analysis"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
